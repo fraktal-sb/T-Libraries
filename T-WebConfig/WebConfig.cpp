@@ -272,6 +272,7 @@ void webConfigLoop()
         if (settings.loadSettings(values) && values.wifiMode == settings.wifiTimedValue) {
             webServer.stop();
             WiFi.softAPdisconnect(true);
+            WiFi.mode(WIFI_OFF);
             wifiStopped = true;
         }
     }
