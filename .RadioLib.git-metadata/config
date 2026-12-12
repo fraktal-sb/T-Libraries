@@ -1,8 +1,0 @@
-[core]
-	repositoryformatversion = 0
-	filemode = true
-	bare = false
-	logallrefupdates = true
-[remote "origin"]
-	url = https://github.com/jgromes/RadioLib.git
-	fetch = +refs/tags/7.8.1:refs/tags/7.8.1
